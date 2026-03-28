@@ -10,6 +10,7 @@ import UserListPage from './features/users/UserListPage'
 import MediaLibraryPage from './features/media/MediaLibraryPage'
 import PageListPage from './features/pages/PageListPage'
 import PageEditorPage from './features/pages/PageEditorPage'
+import DashboardPage from './features/dashboard/DashboardPage'
 
 function ProtectedRoute({ children }: { children: React.ReactNode }) {
 	const { user, isLoading } = useAuth()
@@ -23,10 +24,6 @@ function ProtectedRoute({ children }: { children: React.ReactNode }) {
 }
 
 return user ? <>{children}</> : <Navigate to="/login" replace />
-}
-
-function DashboardPage() {
-	return <h1>Dashboard</h1>
 }
 
 function NotFoundPage() {

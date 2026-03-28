@@ -1,23 +1,15 @@
 import { createTheme } from '@mui/material/styles'
 
-/**
- * High-contrast admin theme.
- * All colour pairs meet WCAG AA (≥4.5:1 for normal text, ≥3:1 for large/UI).
- *
- * Primary  #0D47A1 on white  → ~9.1:1
- * Secondary #4A148C on white → ~10.7:1
- * Body text #1A1A2E on white → ~17:1
- */
 const theme = createTheme({
 	palette: {
 		primary: {
-			main: '#0D47A1',       // deep blue
+			main: '#0D47A1',
 			light: '#5472D3',
 			dark: '#002171',
 			contrastText: '#FFFFFF',
 		},
 		secondary: {
-			main: '#4A148C',       // deep purple
+			main: '#4A148C',
 			light: '#7C43BD',
 			dark: '#12005E',
 			contrastText: '#FFFFFF',
@@ -39,12 +31,12 @@ const theme = createTheme({
 			contrastText: '#FFFFFF',
 		},
 		text: {
-			primary: '#1A1A2E',    // near-black with slight blue tint
-			secondary: '#3D3D5C',  // dark slate — passes 7:1 on white
+			primary: '#1A1A2E',
+			secondary: '#3D3D5C',
 			disabled: '#6E6E8A',
 		},
 		background: {
-			default: '#F0F2F5',    // cool light grey — reduces eye strain vs pure white
+			default: '#F0F2F5',
 			paper: '#FFFFFF',
 		},
 		divider: '#C5C9D4',
@@ -72,7 +64,7 @@ const theme = createTheme({
 		MuiDrawer: {
 			styleOverrides: {
 				paper: {
-					backgroundColor: '#0A2756',   // darker navy sidebar
+					backgroundColor: '#0A2756',
 					color: '#E8EAF6',
 					borderRight: 'none',
 				},
