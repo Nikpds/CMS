@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#0D2B5A"/>
+      <stop offset="100%" stop-color="#060D1F"/>
+    </radialGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E88E5" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#1E88E5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7B1FA2" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#7B1FA2" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1440" height="900" fill="url(#bgGrad)"/>
+
+  <!-- Glow orbs -->
+  <ellipse cx="300" cy="250" rx="320" ry="280" fill="url(#glow1)"/>
+  <ellipse cx="1180" cy="650" rx="300" ry="260" fill="url(#glow2)"/>
+  <ellipse cx="900" cy="150" rx="200" ry="180" fill="url(#glow1)" opacity="0.5"/>
+
+  <!-- Subtle grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1">
+    <line x1="0" y1="100" x2="1440" y2="100"/>
+    <line x1="0" y1="200" x2="1440" y2="200"/>
+    <line x1="0" y1="300" x2="1440" y2="300"/>
+    <line x1="0" y1="400" x2="1440" y2="400"/>
+    <line x1="0" y1="500" x2="1440" y2="500"/>
+    <line x1="0" y1="600" x2="1440" y2="600"/>
+    <line x1="0" y1="700" x2="1440" y2="700"/>
+    <line x1="0" y1="800" x2="1440" y2="800"/>
+    <line x1="100" y1="0" x2="100" y2="900"/>
+    <line x1="200" y1="0" x2="200" y2="900"/>
+    <line x1="300" y1="0" x2="300" y2="900"/>
+    <line x1="400" y1="0" x2="400" y2="900"/>
+    <line x1="500" y1="0" x2="500" y2="900"/>
+    <line x1="600" y1="0" x2="600" y2="900"/>
+    <line x1="700" y1="0" x2="700" y2="900"/>
+    <line x1="800" y1="0" x2="800" y2="900"/>
+    <line x1="900" y1="0" x2="900" y2="900"/>
+    <line x1="1000" y1="0" x2="1000" y2="900"/>
+    <line x1="1100" y1="0" x2="1100" y2="900"/>
+    <line x1="1200" y1="0" x2="1200" y2="900"/>
+    <line x1="1300" y1="0" x2="1300" y2="900"/>
+    <line x1="1400" y1="0" x2="1400" y2="900"/>
+  </g>
+
+  <!-- Connection lines between nodes -->
+  <g stroke="#4FC3F7" stroke-opacity="0.18" stroke-width="1" filter="url(#blur)">
+    <line x1="180" y1="160" x2="420" y2="310"/>
+    <line x1="420" y1="310" x2="650" y2="220"/>
+    <line x1="650" y1="220" x2="890" y2="380"/>
+    <line x1="890" y1="380" x2="1100" y2="270"/>
+    <line x1="1100" y1="270" x2="1280" y2="410"/>
+    <line x1="180" y1="160" x2="320" y2="490"/>
+    <line x1="320" y1="490" x2="560" y2="580"/>
+    <line x1="560" y1="580" x2="780" y2="660"/>
+    <line x1="780" y1="660" x2="1020" y2="590"/>
+    <line x1="1020" y1="590" x2="1260" y2="700"/>
+    <line x1="420" y1="310" x2="320" y2="490"/>
+    <line x1="650" y1="220" x2="560" y2="580"/>
+    <line x1="890" y1="380" x2="780" y2="660"/>
+    <line x1="1100" y1="270" x2="1020" y2="590"/>
+    <line x1="140" y1="720" x2="320" y2="490"/>
+    <line x1="140" y1="720" x2="560" y2="580"/>
+    <line x1="1280" y1="410" x2="1260" y2="700"/>
+    <line x1="890" y1="380" x2="1100" y2="270"/>
+    <line x1="560" y1="580" x2="420" y2="310"/>
+  </g>
+
+  <!-- Network nodes — large -->
+  <g filter="url(#blur)">
+    <circle cx="180" cy="160" r="18" fill="#1E88E5" opacity="0.5"/>
+    <circle cx="650" cy="220" r="16" fill="#1E88E5" opacity="0.45"/>
+    <circle cx="1100" cy="270" r="20" fill="#7B1FA2" opacity="0.5"/>
+    <circle cx="320" cy="490" r="15" fill="#1E88E5" opacity="0.4"/>
+    <circle cx="890" cy="380" r="22" fill="#1E88E5" opacity="0.5"/>
+    <circle cx="1260" cy="700" r="17" fill="#7B1FA2" opacity="0.45"/>
+    <circle cx="140" cy="720" r="14" fill="#7B1FA2" opacity="0.4"/>
+    <circle cx="780" cy="660" r="18" fill="#1E88E5" opacity="0.45"/>
+  </g>
+
+  <!-- Network nodes — crisp bright centres -->
+  <g>
+    <circle cx="180" cy="160" r="5" fill="#90CAF9"/>
+    <circle cx="420" cy="310" r="4" fill="#64B5F6"/>
+    <circle cx="650" cy="220" r="5" fill="#90CAF9"/>
+    <circle cx="890" cy="380" r="6" fill="#42A5F5"/>
+    <circle cx="1100" cy="270" r="5" fill="#CE93D8"/>
+    <circle cx="1280" cy="410" r="4" fill="#BA68C8"/>
+    <circle cx="320" cy="490" r="4" fill="#64B5F6"/>
+    <circle cx="560" cy="580" r="5" fill="#90CAF9"/>
+    <circle cx="780" cy="660" r="5" fill="#64B5F6"/>
+    <circle cx="1020" cy="590" r="4" fill="#CE93D8"/>
+    <circle cx="1260" cy="700" r="5" fill="#BA68C8"/>
+    <circle cx="140" cy="720" r="4" fill="#CE93D8"/>
+  </g>
+
+  <!-- Floating accent shapes -->
+  <g opacity="0.06">
+    <rect x="950" y="50" width="120" height="120" rx="16" stroke="#4FC3F7" stroke-width="1.5" fill="none" transform="rotate(15 1010 110)"/>
+    <rect x="60" y="380" width="90" height="90" rx="12" stroke="#CE93D8" stroke-width="1.5" fill="none" transform="rotate(-10 105 425)"/>
+    <rect x="1150" y="780" width="100" height="100" rx="14" stroke="#4FC3F7" stroke-width="1.5" fill="none" transform="rotate(20 1200 830)"/>
+    <polygon points="480,80 510,130 450,130" stroke="#90CAF9" stroke-width="1.5" fill="none"/>
+    <polygon points="1340,200 1370,250 1310,250" stroke="#CE93D8" stroke-width="1.5" fill="none"/>
+    <polygon points="100,820 130,870 70,870" stroke="#90CAF9" stroke-width="1.5" fill="none"/>
+  </g>
+
+  <!-- Small scattered dots -->
+  <g fill="#FFFFFF" opacity="0.12">
+    <circle cx="70" cy="60" r="1.5"/>
+    <circle cx="230" cy="40" r="1"/>
+    <circle cx="500" cy="130" r="1.5"/>
+    <circle cx="750" cy="80" r="1"/>
+    <circle cx="1050" cy="50" r="1.5"/>
+    <circle cx="1350" cy="90" r="1"/>
+    <circle cx="40" cy="350" r="1"/>
+    <circle cx="200" cy="600" r="1.5"/>
+    <circle cx="700" cy="800" r="1"/>
+    <circle cx="1000" cy="840" r="1.5"/>
+    <circle cx="1400" cy="500" r="1"/>
+    <circle cx="1180" cy="130" r="1.5"/>
+    <circle cx="860" cy="820" r="1"/>
+    <circle cx="370" cy="760" r="1.5"/>
+  </g>
+</svg>

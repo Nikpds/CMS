@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CMS.Api/CMS.Api.csproj" />
+    <Project Path="src/CMS.Application/CMS.Application.csproj" />
+    <Project Path="src/CMS.Domain/CMS.Domain.csproj" />
+    <Project Path="src/CMS.Infrastructure/CMS.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CMS.Architecture.Tests/CMS.Architecture.Tests.csproj" />
+    <Project Path="tests/CMS.IntegrationTests/CMS.IntegrationTests.csproj" />
+    <Project Path="tests/CMS.UnitTests/CMS.UnitTests.csproj" />
+  </Folder>
+</Solution>
